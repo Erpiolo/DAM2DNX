@@ -1,3 +1,3 @@
 
-print("Hola, mundo - Modificación de David y Xaviii")
+print("Hola, mundo - Modificación de David, Xavi y Nil")
 
